@@ -13,11 +13,11 @@ Performance Reliability:- Applied Data Augmentation and Regularization technique
 
 Exploratory Data Analysis (EDA):-
 
-Class Distribution:- Conducted analysis on landmark frequency, identifying that certain locations (like landmark_id: 6051) have significantly higher representation (440 instances) compared to others.
+1)Class Distribution:- Conducted analysis on landmark frequency, identifying that certain locations (like landmark_id: 6051) have significantly higher representation (440 instances) compared to others.
 
-Visual Validation:- Developed a custom function using IPython.display to dynamically fetch and verify landmark images directly from URLs provided in the dataset.
+2)Visual Validation:- Developed a custom function using IPython.display to dynamically fetch and verify landmark images directly from URLs provided in the dataset.
 
-Dataset Integrity:- Performed rigorous data cleaning, confirming zero null values across key fields like id, url, and landmark_id in both training and test sets.
+3)Dataset Integrity:- Performed rigorous data cleaning, confirming zero null values across key fields like id, url, and landmark_id in both training and test sets.
 
 Tech Stack Used in Project:-
 
